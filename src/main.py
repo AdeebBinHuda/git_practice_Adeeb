@@ -6,9 +6,16 @@ x = datetime.datetime.now()
 print(f"Today is : {x}")
 
 
-from utils import add, subtract, multiply,division
+from utils import add, subtract, multiply, divide
 
-print("Addition:", add(10, 5))
-print("Subtraction:", subtract(10, 5))
-print("Multiplication:", multiply(10, 5))
-print("Division:", division(10, 5))
+try:
+    a = 10
+    b = 0
+
+    print("Addition:", add(a, b))
+    print("Subtraction:", subtract(a, b))
+    print("Multiplication:", multiply(a, b))
+    print("Division:", divide(a, b))
+
+except ValueError as e:
+    print("Error:", e)
